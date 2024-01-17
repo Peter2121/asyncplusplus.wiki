@@ -19,7 +19,8 @@ The following options are available in CMake:
 
 Option               | Description
 -------------------- | -----------
-BUILD_SHARED_LIBS    | Whether to build Async++ as a shared library or a static library. When using a static library, you should define LIBASYNC_STATIC in files that include `async++.h`.
+ASYNCXX_BUILD_SHARED | Build Async++ as a shared library (ON by default).
+ASYNCXX_BUILD_STATIC | Build Async++ as a static library (OFF by default). When using a static library, you should define LIBASYNC_STATIC in files that include `async++.h`.
 CMAKE_BUILD_TYPE     | Type of build (Debug, Release, RelWithDebInfo, MinSizeRel)
 USE_CXX_EXCEPTIONS   | Whether to use C++ exceptions. When exceptions are disabled, any operation that would normally cause an exception to be thrown will instead call `std::abort`. While this does not affect the library ABI, you also need to define LIBASYNC_NO_EXCEPTIONS in files that include `async++.h` to ensure that inline functions defined in headers also abort instead of throwing exceptions.
 
